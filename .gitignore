@@ -3,3 +3,8 @@ Thumbs.db
 *.log
 .env
 .env.*
+
+# Local AI / fuzz tooling (not for the repo)
+AI-AUDIT.md
+AI-TEST-COVERAGE.md
+fuzzai.yaml

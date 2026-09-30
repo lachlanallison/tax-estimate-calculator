@@ -19,5 +19,5 @@
   <rect x="150" y="475" width="64" height="18" rx="4" fill="#eff6ff"/>
   <text x="182" y="518" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" font-weight="700" fill="#ffffff">$</text>
   <text x="700" y="442" font-family="system-ui,sans-serif" font-size="24" font-weight="700" fill="#ffffff">Estimate now</text>
-  <text x="680" y="500" font-family="system-ui,sans-serif" font-size="22" fill="#4a4a4a">ATO rates · 202223 to 202526</text>
+  <text x="680" y="500" font-family="system-ui,sans-serif" font-size="22" fill="#4a4a4a">Published ATO rates</text>
 </svg>

@@ -242,6 +242,51 @@ var TAX_YEARS = {
       topRate: 0.1,
     },
   },
+  '2026-27': {
+    label: '2026–27',
+    // Resident 15% from 1 Jul 2026 (Treasury Laws Amendment cost-of-living tax cuts)
+    resident: [
+      { upTo: 18200, base: 0, rate: 0 },
+      { upTo: 45000, base: 0, rate: 0.15 },
+      { upTo: 135000, base: 4020, rate: 0.3 },
+      { upTo: 190000, base: 31020, rate: 0.37 },
+      { upTo: Infinity, base: 51370, rate: 0.45 },
+    ],
+    nonResident: [
+      { upTo: 135000, base: 0, rate: 0.3 },
+      { upTo: 190000, base: 40500, rate: 0.37 },
+      { upTo: Infinity, base: 60850, rate: 0.45 },
+    ],
+    medicareLevy: {
+      levyRate: 0.02,
+      shadeInRate: 0.1,
+      single: {
+        standard: { lower: 28011, upper: 35013 },
+        sapto: { lower: 44268, upper: 55335 },
+      },
+    },
+    mls: {
+      single: {
+        tiers: [
+          { threshold: 105000, rate: 0 },
+          { threshold: 123000, rate: 0.01 },
+          { threshold: 164000, rate: 0.0125 },
+          { threshold: Infinity, rate: 0.015 },
+        ],
+      },
+      familyBase: 210000,
+      perDependentChild: 1500,
+    },
+    help: {
+      type: 'marginal',
+      brackets: [
+        { upTo: 69528, base: 0, rate: 0 },
+        { upTo: 129717, base: 0, rate: 0.15 },
+        { upTo: 186050, base: 9028, rate: 0.17 },
+      ],
+      topRate: 0.1,
+    },
+  },
 };
 
 /**
